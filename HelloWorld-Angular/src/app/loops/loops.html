@@ -1,0 +1,17 @@
+<p>loops works!</p>
+
+
+@for(user of users; track user){
+    <h2>{{user}}</h2>
+}
+
+@for(student of students; track student.name; let count=$index){
+    <h2>
+        <span>{{count+1}}</span>
+        <span>{{student.name}}</span>
+        <span>{{student.age}}</span>
+        <span>{{student.email}}</span>
+        <br>
+        <button (click)="getName(student.name)">Get Name</button>
+    </h2>
+}

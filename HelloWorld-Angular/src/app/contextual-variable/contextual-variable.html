@@ -1,0 +1,30 @@
+<p>contextual-variable works!</p>
+
+<h1>For Loop contextual variable</h1>
+
+@for(user of users; track user; let i = $index){
+    <!-- <h3>This is our first  user {{$index + 1}} user: {{user}}</h3> -->
+    <h3>This is our first  user {{i}} user: {{user}}</h3>
+    <h4>{{$last}}</h4>
+
+    @if ($first){
+        <h3 style="background-color: antiquewhite;">This is our first  user {{i}} user: {{user}}</h3>
+    }
+    @else if($last){
+        <h3 style="background-color: seagreen;">This is our first  user {{i}} user: {{user}}</h3>
+    }
+
+    @if ($odd){
+        <h3 style="background-color: silver;">This is our first  user {{i}} user: {{user}}</h3>
+    }
+    @else if ($even){
+        <h3 style="background-color: slateblue;">This is our first  user {{i}} user: {{user}}</h3>
+    }
+
+    <!-- {{$count}} -->
+
+
+}
+@empty(){
+    <h1>404: No record found</h1>
+}

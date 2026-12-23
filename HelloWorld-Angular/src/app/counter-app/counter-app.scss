@@ -1,0 +1,68 @@
+.outerDesign {
+  min-height: 100vh;
+  display: grid;
+  place-content: center;
+  gap: 1.5rem;
+  padding: 2rem;
+  background: #f3f6fb;
+  color: #1f2937;
+  font-family: system-ui, sans-serif;
+
+  h2 {
+    margin: 0;
+    text-align: center;
+    font-size: 1.75rem;
+  }
+}
+
+.counterChanger {
+  min-width: 20rem;
+  padding: 2rem;
+  border-radius: 1rem;
+  background: #fff;
+  box-shadow: 0 12px 32px rgb(31 41 55 / 12%);
+  text-align: center;
+
+  h1 {
+    margin: 0 0 1.5rem;
+    color: #2563eb;
+    font-size: 4rem;
+    line-height: 1;
+  }
+}
+
+.buttonClass {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+
+  button {
+    padding: 0.65rem 1rem;
+    border: 0;
+    border-radius: 0.5rem;
+    background: #2563eb;
+    color: #fff;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 150ms ease, transform 150ms ease;
+
+    &:hover {
+      background: #1d4ed8;
+      transform: translateY(-1px);
+    }
+
+    &:focus-visible {
+      outline: 3px solid #93c5fd;
+      outline-offset: 3px;
+    }
+  }
+}
+
+@media (max-width: 480px) {
+  .counterChanger {
+    min-width: 0;
+    padding: 1.5rem;
+  }
+}
