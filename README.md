@@ -21,6 +21,12 @@
 # Effect in Angular
 # For Loop Contextual Variables | $count, $index, $last, $first, $odd and $even | empty block of for loop |
 # Two way Binding | Forms Module | Apply Ng-model, | Input field two way binding |
+# To Do List In Angular | To do List project in angular
+# Dynamic Styling in Angular 
+# Directives : is class that adds additional behaviour to elements in your application | give more power to DOM | id-else condition | for loop | add style | ngif, ngFor, ngStyle, ngSwitch, ngClass
+
+# Basic Routing in Angular : Make Some Component for pages | Import & Register route file | Make links for open pages with routes.
+
 
 
 

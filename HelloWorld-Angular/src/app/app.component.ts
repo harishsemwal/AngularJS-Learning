@@ -10,10 +10,13 @@ import { ComputedSignals } from './computed-signals/computed-signals';
 import { Effect } from './effect/effect';
 import { ContextualVariable } from './contextual-variable/contextual-variable';
 import { TwoWayBinding } from './two-way-binding/two-way-binding';
+import { ToDoListProject } from './to-do-list-project/to-do-list-project';
+import { DynamicStyling } from './dynamic-styling/dynamic-styling';
+import { Directives } from './directives/directives';
 
 @Component({
   selector: 'app-root',
-  imports: [TwoWayBinding],
+  imports: [Directives],
   styleUrl: './app.component.scss',
   templateUrl: './app.component.html',
 })

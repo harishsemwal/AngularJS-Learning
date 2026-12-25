@@ -1,0 +1,14 @@
+ul{
+    display: flex;
+    justify-content: space-between;
+    list-style-type: none;
+}
+
+li{
+    margin-left: 20px;
+    button{
+        color: white;
+        background-color: red;
+
+    }
+}
