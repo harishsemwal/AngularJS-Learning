@@ -1,0 +1,27 @@
+<nav class="navbar">
+  <div class="brand">
+    <h2>LOGO</h2>
+  </div>
+
+  <ul class="nav-links">
+    <li>
+        <a routerLink="active" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}"></a>
+    </li>
+    <li>
+      <a routerLink="/home" routerLinkActive="active">Profile</a>
+    </li>
+    <li>
+      <a routerLink="/profile" routerLinkActive="active">Profile</a>
+    </li>
+    <li>
+      <a routerLink="/register" routerLinkActive="active">Register</a>
+    </li>
+    <li>
+      <a routerLink="/signup" routerLinkActive="active">Sign Up</a>
+    </li>
+  </ul>
+</nav>
+
+<main class="content">
+  <router-outlet />
+</main>

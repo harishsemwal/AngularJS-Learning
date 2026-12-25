@@ -27,6 +27,11 @@
 
 # Basic Routing in Angular : Make Some Component for pages | Import & Register route file | Make links for open pages with routes.
 
+# Header with Routing | Add Active class | add home page for root|
+
+# 404 Page in Angular | make component | add routing | wild card routing | 
+
+
 
 
 

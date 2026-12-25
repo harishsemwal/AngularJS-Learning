@@ -13,10 +13,14 @@ import { TwoWayBinding } from './two-way-binding/two-way-binding';
 import { ToDoListProject } from './to-do-list-project/to-do-list-project';
 import { DynamicStyling } from './dynamic-styling/dynamic-styling';
 import { Directives } from './directives/directives';
+import { Routing } from './routing/routing';
+import { RouterLink, RouterOutlet } from '@angular/router';
+import { Header } from './header/header';
+import { Pagenotfound } from './pagenotfound/pagenotfound';
 
 @Component({
   selector: 'app-root',
-  imports: [Directives],
+  imports: [Pagenotfound],
   styleUrl: './app.component.scss',
   templateUrl: './app.component.html',
 })
