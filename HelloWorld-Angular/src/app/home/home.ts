@@ -1,11 +1,18 @@
 import { Component } from '@angular/core';
 import { Header } from '../header/header';
-import { RouterLink, RouterLinkActive, RouterOutlet } from '@angular/router';
+import { Router, RouterLink, RouterLinkActive, RouterOutlet } from '@angular/router';
 
 @Component({
-  imports: [],
+  imports: [RouterLink],
   selector: 'app-home',
   styleUrl: './home.scss',
   templateUrl: './home.html',
 })
-export class Home {}
+export class Home {
+
+  constructor(private router: Router){}
+
+  goToProfile(){
+    this.router.navigate(['profile-routing'], {queryParams:{name: 'Harish Semwal'}})
+  }
+}

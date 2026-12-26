@@ -24,12 +24,14 @@
 # To Do List In Angular | To do List project in angular
 # Dynamic Styling in Angular 
 # Directives : is class that adds additional behaviour to elements in your application | give more power to DOM | id-else condition | for loop | add style | ngif, ngFor, ngStyle, ngSwitch, ngClass
-
 # Basic Routing in Angular : Make Some Component for pages | Import & Register route file | Make links for open pages with routes.
-
 # Header with Routing | Add Active class | add home page for root|
-
 # 404 Page in Angular | make component | add routing | wild card routing | 
+# Pass data form one page to another page. | Pass data with Router Link | Pass data with button click | Pass data with Router
+# Dynamic Routing | make component | make dynamic route | make dynamic links |
+# Forms in Angular | Login | Sign Up | Email Subscription | Added Or Updating Data in DB | Reactive form | template Driven forms
+# Basic Reactive Form | Import and use | Get value from input | update value | set default value
+
 
 
 
