@@ -53,7 +53,7 @@
 # Populate Data In Input Fields with API | why need it | Make api call | populate fields
 # Route Lazy Loading | Make Route | Apply Lazy loading route | Test lazy loading
 # How to change root component: change index.html, main.js
-# How to modify component through 2 scss file. 
+# How to modify component through 2 scss file. use: styleUrls: ['./app.scss', '../style.scss]
 
 Thank You - Finally
 I have done with angular now :)
