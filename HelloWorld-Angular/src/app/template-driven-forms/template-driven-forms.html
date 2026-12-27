@@ -1,0 +1,20 @@
+<p>template-driven-forms works!</p>
+
+<form #userForm="ngForm" (ngSubmit)="addDetails(userForm.value)">
+    <input type="text" placeholder="enter name: " name="name" ngModel>
+    <br><br>
+    <input type="password" placeholder="enter password" name="password" ngModel>
+    <br><br>
+    <select name="gender" ngModel>
+        <option value="">Select Gender</option>
+        <option value="male">Male</option>
+        <option value="female">Female</option>
+    </select>
+    <br><br>
+    <input type="range" name="0" id="20" name="range" ngModel>
+    <h3>{{UserDetials.name}}</h3>
+    <h3>{{UserDetials.password}}</h3>
+    <h3>{{UserDetials.gender}}</h3>
+    <h3>{{UserDetials.range}}</h3>
+    <button>Add User</button>
+</form>

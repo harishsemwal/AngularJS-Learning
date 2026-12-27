@@ -1,0 +1,20 @@
+<p>to-do-list-project works!</p>
+
+<input [(ngModel)]="task" type="text"  placeholder="enter your task: ">
+
+<button (click)="addTask()">Add Task</button>
+
+<br>
+<br>
+
+<table>
+    <tr>
+        @for(task of taskList; track task.id){
+            <ul>
+                <li>{{task.id}}</li>
+                <li>{{task.task}}</li>
+                <li><button (click)="delete(task.id)">Dekete</button></li>
+            </ul>
+        }
+    </tr>
+</table>

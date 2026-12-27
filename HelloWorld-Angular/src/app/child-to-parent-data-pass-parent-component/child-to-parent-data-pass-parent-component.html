@@ -1,0 +1,8 @@
+<p>child-to-parent-data-pass-parent-component works!</p>
+<h2>Parent Component</h2>
+
+<app-child-to-parent-data-pass-child-component (getUsers)="handleUsers($event)"></app-child-to-parent-data-pass-child-component>
+
+@for (user of users; track user) {
+    <h3>User name is: {{user}}</h3>
+}

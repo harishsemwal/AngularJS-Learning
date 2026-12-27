@@ -1,0 +1,12 @@
+<p>two-way-binding works!</p>
+
+
+// Two way binding
+<input [(ngModel)]="name" type="text" placeholder="enter name: ">
+<h2>{{name}}</h2>
+
+
+
+// Normal Way 
+<input type="text" (input)="changeName($event)" placeholder="enter name ">
+<h1>{{name}}</h1>

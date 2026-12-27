@@ -1,0 +1,24 @@
+<p>signals works!</p>
+
+<h1>{{x}}</h1>
+
+<h1>{{count()}}</h1>
+
+<button (click)="count.set(100)">Increase Value</button>
+
+<!-- <button (click)="x.set(100)">Increase Value</button> -->
+
+<button (click)="updateValue()">Update Value</button>
+
+<br>
+<br>
+
+<h1>Increment Decrement</h1>
+
+<br>
+<br>
+
+<h2>{{countTrack()}}</h2>
+<button (click)="countTrack.set(countTrack() - 1)">Decrement</button>
+<button (click)="countTrack.set(countTrack() + 1)">Increment</button>
+

@@ -1,0 +1,9 @@
+<p>reuse-services-in-angular works!</p>
+
+<button (click)="getProductData()">getData</button>
+
+@for (productData of productDataList; track productData) {
+    <li>{{productData.name}}</li>
+    <li>{{productData.branch}}</li>
+    <li>{{productData.price}}</li>
+}

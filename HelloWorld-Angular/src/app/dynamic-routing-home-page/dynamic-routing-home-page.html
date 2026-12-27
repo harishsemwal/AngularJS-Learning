@@ -1,0 +1,9 @@
+<p>dynamic-routing-home-page works!</p>
+
+@for(user of users; track user.id){
+
+    <li>
+        <a routerLink="user/{{user.id}}/{{user.name}}">{{user.name}}</a>
+    </li>
+    
+}

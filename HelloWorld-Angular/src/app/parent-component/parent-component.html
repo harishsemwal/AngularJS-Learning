@@ -1,0 +1,18 @@
+<p>parent-component works!</p>
+
+<app-child-component [user]="username" [city]="cityName"></app-child-component>
+
+<select #selectedUser (change)="onUserChange(selectedUser.value)">
+    <option value="Harsih">Harish</option>
+    <option value="Prasad">Prasad</option>
+    <option value="Semwal">Semwal</option>
+    <option value="Tommy">Tommy</option>
+</select>
+
+<br><br><br>
+
+<h2>Reuse Component</h2>
+@for (user of users; track user) {
+    <div>{{user}}</div>
+    <app-child-component [user]="user"></app-child-component>
+}
