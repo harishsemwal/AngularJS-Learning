@@ -38,4 +38,14 @@ export class ProductService {
     const url = 'http://localhost:3000/delete';
     this.http.delete(url + '/' + id);
   }
+
+  updateUsers(id: string): Observable<User>{
+    const url = 'http://localhost:3000/users';
+    return this.http.get<User>(url + '/' + id);
+  }
+
+  updateUser(user: User): Observable<User>{
+    const url = 'http://localhost:3000/users';
+    return this.http.put<User>(url + '/' + user.id, user);
+  }
 }

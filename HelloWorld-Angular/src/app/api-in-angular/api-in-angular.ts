@@ -12,6 +12,7 @@ import { User } from '../interfaces/User';
 export class ApiInAngular {
   productList: any
   userList: any
+  selectedUser: User | null = null
   constructor(private productService: ProductService){
 
   }
@@ -37,5 +38,18 @@ export class ApiInAngular {
   deleteUser(id: string){
     this.productService.deleteUsers(id);
     console.log(id);
+  }
+
+  selectUpdateUser(id: string){
+    this.productService.updateUsers(id).subscribe((user: User) => {
+      this.selectedUser = user;
+      console.log(user);
+    })
+  }
+
+  updateUser(user: User){
+    this.productService.updateUser(user).subscribe((data: User) => {
+      console.log(data);
+    });
   }
 }

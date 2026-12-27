@@ -51,7 +51,7 @@
 # Define Data Type for API Result | what is interface | Define Data type with reference | apply datatype to result
 # Delete API Method in Angular | Make Service Funtion | 
 # Populate Data In Input Fields with API | why need it | Make api call | populate fields
-
+# Route Lazy Loading | Make Route | Apply Lazy loading route | Test lazy loading
 
 
 

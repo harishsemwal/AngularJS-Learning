@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, Input } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { User } from '../interfaces/User';
 
@@ -9,6 +9,8 @@ import { User } from '../interfaces/User';
   templateUrl: './api-form-in-angular.html',
 })
 export class ApiFormInAngular {
+  @Input() selectedUser: User | null = null;
+
   addUser(user: User){
     console.log(user);
     

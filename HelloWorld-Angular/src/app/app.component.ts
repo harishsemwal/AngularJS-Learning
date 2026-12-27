@@ -14,10 +14,11 @@ import { PipeInAngular } from './pipe-in-angular/pipe-in-angular';
 import { ComponentLifeCycle } from './component-life-cycle/component-life-cycle';
 import { ReuseServicesInAngular } from './reuse-services-in-angular/reuse-services-in-angular';
 import { ApiInAngular } from './api-in-angular/api-in-angular';
+import { RouteLazyLoading } from './route-lazy-loading/route-lazy-loading';
 
 @Component({
   selector: 'app-root',
-  imports: [ApiInAngular],
+  imports: [RouteLazyLoading],
   styleUrl: './app.component.scss',
   templateUrl: './app.component.html',
 })

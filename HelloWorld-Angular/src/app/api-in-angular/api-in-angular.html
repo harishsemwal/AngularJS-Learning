@@ -32,10 +32,11 @@
             <td>{{ product.returnPolicy }}</td>
             <td>{{ product.stock }}</td>
           </tr>
-        } @empty {
+        <!-- } @empty {
           <tr>
             <td colspan="8">No products found</td>
           </tr>
+        } -->
         }
       </tbody>
     </table>
@@ -53,6 +54,8 @@
           <th>Age</th>
           <th>Gender</th>
           <th>City</th>
+          <th>Delete</th>
+          <th>Update</th>
         </tr>
       </thead>
 
@@ -66,16 +69,17 @@
             <td>{{ user.gender }}</td>
             <td>{{ user.city }}</td>
             <td><button (click)="deleteUser(user.id)">Delete</button></td>
+            <td><button (click)="selectUpdateUser(user.id)">Update User</button></td>
           </tr>
-        } @empty {
+        <!-- } @empty {
           <tr>
             <td colspan="6">No users found</td>
-          </tr>
+          </tr> -->
         }
       </tbody>
     </table>
   </div>
 
-  <app-api-form-in-angular></app-api-form-in-angular>
+  <app-api-form-in-angular [selectedUser]="selectedUser"></app-api-form-in-angular>
 
 </div>
