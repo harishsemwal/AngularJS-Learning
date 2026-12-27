@@ -55,6 +55,6 @@
 # How to change root component: change index.html, main.js
 # How to modify component through 2 scss file. use: styleUrls: ['./app.scss', '../style.scss]
 
-Thank You - Finally
+Thank You - Finally....
 I have done with angular now :)
 
