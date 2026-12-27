@@ -3,7 +3,7 @@ import { Header } from '../header/header';
 import { Router, RouterLink, RouterLinkActive, RouterOutlet } from '@angular/router';
 
 @Component({
-  imports: [RouterLink],
+  imports: [],
   selector: 'app-home',
   styleUrl: './home.scss',
   templateUrl: './home.html',

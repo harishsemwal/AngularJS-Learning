@@ -31,11 +31,15 @@
 # Dynamic Routing | make component | make dynamic route | make dynamic links |
 # Forms in Angular | Login | Sign Up | Email Subscription | Added Or Updating Data in DB | Reactive form | template Driven forms
 # Basic Reactive Form | Import and use | Get value from input | update value | set default value
+# Form Grouping in Reactive Forms | why use | get value from input | set value in input | set default value | Organization & Readability | Validation & error handling | Accessing Group values
+# Reactive Forms validation | Rquired, minimum char, email validation | make getter | define: validation, error
 
+# Template Driven Forms | Make Form and Input field | Get Input Field | - which is handle by html completely.
 
+# Template Driven Forms Validation | Required | Min Max Length | Validation Message | Disable Button
 
+# Pass Data Parent to Child Component | why need to pass | make child | pass from parent to child | pass value with dropdown | pass more than one data
 
-
-
+# Reuse Component | Make Array of users | Display | make user child component | pass user name in child
 
 

@@ -1,0 +1,144 @@
+:host {
+  display: block;
+  max-width: 520px;
+  margin: 48px auto;
+  padding: 36px;
+  box-sizing: border-box;
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.18);
+  color: #1e293b;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+p {
+  margin: 0 0 8px;
+  color: #64748b;
+  font-size: 14px;
+
+  + p {
+    margin-bottom: 28px;
+    color: #0f172a;
+    font-size: 26px;
+    font-weight: 700;
+  }
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input,
+select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #0f172a;
+  font: inherit;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+
+  &::placeholder {
+    color: #94a3b8;
+  }
+
+  &:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+  }
+
+  &.ng-invalid.ng-dirty,
+  &.ng-invalid.ng-touched {
+    border-color: #dc2626;
+  }
+
+  &.ng-valid.ng-dirty,
+  &.ng-valid.ng-touched {
+    border-color: #16a34a;
+  }
+}
+
+select {
+  cursor: pointer;
+}
+
+input[type='range'] {
+  height: 24px;
+  padding: 0;
+  border: 0;
+  accent-color: #2563eb;
+  cursor: pointer;
+
+  &.ng-invalid.ng-dirty,
+  &.ng-invalid.ng-touched {
+    box-shadow: none;
+  }
+}
+
+form > span {
+  display: block;
+  margin: -4px 0 8px;
+  color: #dc2626;
+  font-size: 13px;
+  font-weight: 600;
+
+  span {
+    display: block;
+  }
+}
+
+button {
+  width: 100%;
+  margin-top: 8px;
+  padding: 13px;
+  border: 0;
+  border-radius: 8px;
+  background: #2563eb;
+  color: #ffffff;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.1s ease;
+
+  &:hover:not(:disabled) {
+    background: #1d4ed8;
+  }
+
+  &:active:not(:disabled) {
+    transform: scale(0.99);
+  }
+
+  &:disabled {
+    background: #94a3b8;
+    cursor: not-allowed;
+  }
+}
+
+h3 {
+  margin: 10px 0 0;
+  padding: 10px 12px;
+  border-left: 3px solid #2563eb;
+  background: #f8fafc;
+  color: #334155;
+  font-size: 14px;
+
+  &:nth-of-type(1) {
+    margin-top: 24px;
+  }
+}
+
+@media (max-width: 600px) {
+  :host {
+    margin: 20px;
+    padding: 24px;
+  }
+
+  p + p {
+    font-size: 22px;
+  }
+}

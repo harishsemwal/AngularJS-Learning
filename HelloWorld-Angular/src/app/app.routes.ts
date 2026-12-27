@@ -14,5 +14,5 @@ export const routes: Routes = [
     { path: 'register', component: Register },
     { path: 'signup', component: Signup },
     { path: 'home', component: Home },
-    // { path: '**', component: Pagenotfound}
+    { path: '**', component: Pagenotfound}
 ];
