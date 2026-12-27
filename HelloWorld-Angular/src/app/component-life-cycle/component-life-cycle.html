@@ -1,0 +1,7 @@
+<p>component-life-cycle works!</p>
+
+<button (click)="updateCounter()">Count: {{counter}}</button>
+
+<div *ngIf="counter != 5">
+    <app-component-life-cycle-child [counter] = "counter" #user></app-component-life-cycle-child>
+</div>

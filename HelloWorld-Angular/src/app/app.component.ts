@@ -9,10 +9,15 @@ import { ReactiveFormValidation } from './reactive-form-validation/reactive-form
 import { TemplateDrivenForms } from './template-driven-forms/template-driven-forms';
 import { TemplateDrivenFormValidation } from './template-driven-form-validation/template-driven-form-validation';
 import { ParentComponent } from './parent-component/parent-component';
+import { ChildToParentDataPassParentComponent } from './child-to-parent-data-pass-parent-component/child-to-parent-data-pass-parent-component';
+import { PipeInAngular } from './pipe-in-angular/pipe-in-angular';
+import { ComponentLifeCycle } from './component-life-cycle/component-life-cycle';
+import { ReuseServicesInAngular } from './reuse-services-in-angular/reuse-services-in-angular';
+import { ApiInAngular } from './api-in-angular/api-in-angular';
 
 @Component({
   selector: 'app-root',
-  imports: [ParentComponent],
+  imports: [ApiInAngular],
   styleUrl: './app.component.scss',
   templateUrl: './app.component.html',
 })

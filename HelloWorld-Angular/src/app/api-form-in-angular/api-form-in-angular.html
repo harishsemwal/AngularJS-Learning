@@ -1,0 +1,11 @@
+<p>api-form-in-angular works!</p>
+
+<form #userForm="ngForm" (ngSubmit)="addUser(userForm.value)">
+    <input type="text" placeholder="enter name" name="name" ngModel>
+    <br>
+    <input type="email" placeholder="enter email" name="email" ngModel>
+    <br>
+    <input type="age" placeholder="enter age" name="age" ngModel>
+    <br>
+    <button>Add User</button>
+</form>

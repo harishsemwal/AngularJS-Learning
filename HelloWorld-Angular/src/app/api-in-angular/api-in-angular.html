@@ -1,0 +1,81 @@
+
+<div class="api-container">
+
+  <h2>Product Details</h2>
+
+  <div class="table-container">
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Image</th>
+          <th>Title</th>
+          <th>Availability</th>
+          <th>Description</th>
+          <th>Discount</th>
+          <th>Return Policy</th>
+          <th>Stock</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        @for (product of productList; track product.id) {
+          <tr>
+            <td>{{ product.id }}</td>
+            <td>
+              <img [src]="product.thumbnail" [alt]="product.title">
+            </td>
+            <td>{{ product.title }}</td>
+            <td>{{ product.availabilityStatus }}</td>
+            <td class="description">{{ product.description }}</td>
+            <td>{{ product.discountPercentage }}%</td>
+            <td>{{ product.returnPolicy }}</td>
+            <td>{{ product.stock }}</td>
+          </tr>
+        } @empty {
+          <tr>
+            <td colspan="8">No products found</td>
+          </tr>
+        }
+      </tbody>
+    </table>
+  </div>
+
+  <h2>User Details</h2>
+
+  <div class="table-container">
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Name</th>
+          <th>Email</th>
+          <th>Age</th>
+          <th>Gender</th>
+          <th>City</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        @for (user of userList; track user.id) {
+          <tr>
+            <td>{{ user.id }}</td>
+            <td>{{ user.name }}</td>
+            <td>{{ user.email }}</td>
+            <td>{{ user.age }}</td>
+            <td>{{ user.gender }}</td>
+            <td>{{ user.city }}</td>
+            <td><button (click)="deleteUser(user.id)">Delete</button></td>
+          </tr>
+        } @empty {
+          <tr>
+            <td colspan="6">No users found</td>
+          </tr>
+        }
+      </tbody>
+    </table>
+  </div>
+
+  <app-api-form-in-angular></app-api-form-in-angular>
+
+</div>

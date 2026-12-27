@@ -39,7 +39,19 @@
 # Template Driven Forms Validation | Required | Min Max Length | Validation Message | Disable Button
 
 # Pass Data Parent to Child Component | why need to pass | make child | pass from parent to child | pass value with dropdown | pass more than one data
-
 # Reuse Component | Make Array of users | Display | make user child component | pass user name in child
+# Pipe in Angular | Custom Pipe | Make custom pipe | add Param with pipe | 
+# Component lifecycle methods | life cycle method list | example | Creation, change, detection, rendering, destruction. 
+# Services in Angular: provide a way for you to separate angular app data and functions that can be used by multiple components in your app. 
+
+# API | Need Data From DB | but JS can not directly communicate with DB | Need java
+# API call in angular js | make service | api call | config change | Handle API
+# JSON Server and Make API | make db.json | make db.json | test with thunder client | GET | PUT | POST | PATCH
+# Integrate JSON Service API
+# Define Data Type for API Result | what is interface | Define Data type with reference | apply datatype to result
+# Delete API Method in Angular | Make Service Funtion | 
+# Populate Data In Input Fields with API | why need it | Make api call | populate fields
+
+
 
 

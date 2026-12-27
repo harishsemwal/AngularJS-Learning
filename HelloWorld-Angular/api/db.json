@@ -1,0 +1,80 @@
+{
+  "$schema": "./node_modules/json-server/schema.json",
+  "posts": [
+    {
+      "id": "1",
+      "title": "a title",
+      "views": 100
+    },
+    {
+      "id": "2",
+      "title": "another title",
+      "views": 200
+    }
+  ],
+  "comments": [
+    {
+      "id": "1",
+      "text": "a comment about post 1",
+      "postId": "1"
+    },
+    {
+      "id": "2",
+      "text": "another comment about post 1",
+      "postId": "1"
+    }
+  ],
+  "profile": {
+    "name": "typicode"
+  },
+  "users": [
+    {
+      "id": "1",
+      "name": "Harish Semwal",
+      "email": "harish@gmail.com",
+      "age": 23,
+      "gender": "Male",
+      "city": "Dehradun"
+    },
+    {
+      "id": "2",
+      "name": "Rahul Sharma",
+      "email": "rahul@gmail.com",
+      "age": 25,
+      "gender": "Male",
+      "city": "Delhi"
+    },
+    {
+      "id": "3",
+      "name": "Priya Singh",
+      "email": "priya@gmail.com",
+      "age": 22,
+      "gender": "Female",
+      "city": "Mumbai"
+    },
+    {
+      "id": "4",
+      "name": "Aman Verma",
+      "email": "aman@gmail.com",
+      "age": 26,
+      "gender": "Male",
+      "city": "Bangalore"
+    },
+    {
+      "id": "5",
+      "name": "Sneha Rawat",
+      "email": "sneha@gmail.com",
+      "age": 24,
+      "gender": "Female",
+      "city": "Pune"
+    },
+    {
+      "id": "6",
+      "name": "Vikas Kumar",
+      "email": "vikas@gmail.com",
+      "age": 27,
+      "gender": "Male",
+      "city": "Hyderabad"
+    }
+  ]
+}

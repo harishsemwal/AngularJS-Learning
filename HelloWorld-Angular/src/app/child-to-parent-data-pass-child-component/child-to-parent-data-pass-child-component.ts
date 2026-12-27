@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, EventEmitter, Output } from '@angular/core';
 
 @Component({
   imports: [],
@@ -6,4 +6,15 @@ import { Component } from '@angular/core';
   styleUrl: './child-to-parent-data-pass-child-component.scss',
   templateUrl: './child-to-parent-data-pass-child-component.html',
 })
-export class ChildToParentDataPassChildComponent {}
+export class ChildToParentDataPassChildComponent {
+  @Output() getUsers = new EventEmitter();
+  users=['Harish', 'Prasad', 'Semwal', 'Peter', 'Harry'];
+
+  // ngOnInit(){
+  //   this.getUsers.emit(this.users);
+  // }
+
+  loadData(){
+    this.getUsers.emit(this.users);
+  }
+}
