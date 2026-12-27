@@ -6,7 +6,7 @@
   },
   "newProjectRoot": "projects",
   "projects": {
-    "HelloWorld-Angular": {
+    "angular19": {
       "projectType": "application",
       "schematics": {
         "@schematics/angular:component": {
@@ -61,10 +61,10 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "HelloWorld-Angular:build:production"
+              "buildTarget": "angular19:build:production"
             },
             "development": {
-              "buildTarget": "HelloWorld-Angular:build:development"
+              "buildTarget": "angular19:build:development"
             }
           },
           "defaultConfiguration": "development"
